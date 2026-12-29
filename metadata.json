@@ -1,0 +1,8 @@
+{
+  "name": "Meridian Router Dashboard",
+  "description": "Monitor live bandwidth per device, identify top consumers, block or restore devices, and inspect domain names accessed across your network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
